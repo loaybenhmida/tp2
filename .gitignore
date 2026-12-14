@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+wwwroot/uploads/categories/*
+!wwwroot/uploads/categories/.gitkeep
